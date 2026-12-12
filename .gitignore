@@ -1,0 +1,15 @@
+# Dataset and generated results
+data/
+artifacts/
+checkpoints/
+
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
